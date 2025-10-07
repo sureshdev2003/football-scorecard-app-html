@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>textmatch</title>
+    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+</head>
+<style>
+   *{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+   }
+   .container{
+    justify-content: center;
+    text-align: center;
+    margin: 20px;
+    color: #0000ff;
+    position: relative;
+    bottom: 70px;
+   }
+   h1{
+        margin-top: 120px;
+        padding: 30px;
+        font-size: 3rem;
+   }
+   .textbox input{
+
+    width: 30%;
+    height: 40px;
+    font-size: 1.5em;
+    border-radius: 8px;
+    padding: 5px 10px;
+    box-sizing: border-box;
+    margin: 7px 0 20px;
+    border: 2px solid #0000ff;
+    border-radius: 8px;
+    padding: 20px 30px;
+      
+   }
+    input:hover{
+        background-color: aqua;
+        color: black;
+    }
+    h2{
+        font-size: 3rem;
+        padding: 30px;
+    }
+    .radio label{
+        font-size: 20px;
+        font-weight: 600;
+
+    }
+    .radios label{
+        font-size: 20px;
+        font-weight: 600px;
+
+    }
+    button{
+         position: relative;
+         top:30px;
+         text-align: center;        
+         border-radius: 10px;
+         background-color: #0000ff;
+       font-size: 45px;
+        font-weight: 600;
+       color: black;
+        padding: 1px 40px;
+       border-radius: 10px;
+       border: 2px solid #0000ff;
+         
+         
+
+    }
+    .btn a{
+        text-decoration: none;
+        font-size: 1.5rem;
+        color: #000000;
+        
+    }
+    button:hover{
+        background-color: #fff;
+    }
+    .box{
+        
+        font-size: 20px;
+       
+    }
+    .box input{
+        display: block;
+        position: relative;
+        width: 150px;
+    font-size: 1.5em;
+    border-radius: 8px;
+    padding: 1px 10px;
+    box-sizing: border-box;
+    margin: 7px 0 20px;
+    text-align: center;
+    background-color: #0000ff;
+    color: #fff;
+    border: 2px solid #0000ff;
+    }
+
+    .box label{
+        border-bottom: 2px solid;
+        text-transform: uppercase;
+        
+    }
+    .box input{
+         position: relative;
+         left: 660px;
+        
+    }    
+</style>
+<body>
+
+    <div class="container">
+        <i class="fa-solid fa-house"></i>
+        <h1 class="h1">CREATE MATCH</h1>
+    
+
+    <div class="textbox">
+        <input type="text" id="team1" name="team1" class="input" placeholder="Team name 1" required autocomplete="off">
+        <!-- <label for="name" class="input-lable">ENTER NAME</label> -->
+        </div>
+        <div class="textbox"> 
+            <input type="text" id="team1" name="team1" class="input" placeholder="Team name 2" required autocomplete="off">
+        <!-- <label for="name" class="input-lable">ENTER NAME</label> -->
+        </div>
+        
+        <div class="radio">
+            <div class="toss">
+                <h2> Toss win</h2>
+            </div>
+            <input type="radio" name="toss"  id="win" value="win">
+            <label for="win">Team  name1</label>
+            <input type="radio" name="toss"  id="loss" value="loss">
+            <label for="loss">Team name2</label>
+        </div>
+      
+        <div class="radios">
+            <div >
+                <h2>choose to</h2>
+            </div>
+            <input type="radio" name="toss"  id="touch" value="touch">
+            <label for="post">TOUCH</label>
+            <input type="radio" name="toss"  id="post" value="post">
+            <label for="post">POST</label>
+        </div>
+         <div class="box">
+            <label for="">total duration</label>
+            <input text="number" id="number" placeholder="Duration" value="number">
+        </div> 
+
+        <div class="btn">
+            <button> <a href="playername.html">CREATE</a></button>
+        </div>
+
+    </div>
+
+
+    <script>
+        getgoal();
+        document.getElementById("A-img").innerHTML = team1;
+        document.getElementById("B-img").innerHTML = team2;
+    </script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<style>
+      *{
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+        
+      }
+    body{
+        background-color: #ffffff;
+          /* background-image:url(img/240_F_519100086_nYoWHtIAstmEL0HHBufPInLlv1fuARu9.jpg); */
+        background-size: cover;
+        background-position: center;
+       
+    }
+    .container{
+        width: 300px;
+        height: 300px;
+        background-color: rgb(255, 255, 255);
+        color: #000000;
+        text-align: center;
+        position: relative;
+        left: 170px;
+        
+
+    }
+    .left h1{
+        font-size: 36px;
+        
+
+        
+
+    }
+    .left{
+        width: 100%;
+        min-height: 50px;
+        background: #6c75ff;
+        margin: 20px 0 ;
+        border-radius: 20px;
+    }
+    .left input{
+        width: 100%;
+        height: 100%;
+        background: transparent;
+        border: none;
+        outline: none;
+        border: 2px solid rgba(255,255,255);
+        font-size: 20px;
+        text-align: center;
+        padding: 10px 20px 0px ;
+        
+        
+    }
+    .left input::placeholder{
+        color: #000000;
+        font-size: 1rem;
+        text-align: center;
+        
+    
+      
+    }
+    .left label{
+        font-size: 20PX;
+    }
+    .containerss{
+        width: 300px;
+        height: 300px;
+        background-color: rgb(255, 255, 255);
+        color: #000000;
+        text-align: center;
+        position: relative;
+        left: 1000px;
+        bottom: 298px;
+        
+
+    }
+    .right h1{
+        font-size: 36px;
+        
+
+        
+
+    }
+    .right{
+        width: 100%;
+        min-height: 50px;
+        background: #6c75ff;
+        margin: 20px 0 ;
+        border-radius: 20px;
+    }
+    .right input{
+        width: 100%;
+        height: 100%;
+        background: transparent;
+        border: none;
+        outline: none;
+        border: 2px solid rgba(255,255,255);
+        font-size: 20px;
+        text-align: center;
+        padding: 10px 20px 0px ;
+        
+        
+    }
+    .right input::placeholder{
+        color: #000000;
+        font-size: 1rem;
+        text-align: center;
+        
+    
+      
+    }
+    .right label{
+        font-size: 20PX;
+    }
+    
+    
+    
+        
+    
+  
+    
+    .stopwatch{
+        width: 90%;
+        max-width: 350px;
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+        justify-content: center;
+        text-align: center; 
+        padding: 20px;
+        margin-top: 30px;
+        margin-left: 570px;
+        background-color: rgba(0,0,0,0.1) ;
+        color: #000000;
+        box-shadow:  0 10px  10px rgba(0,0,0,0.6);
+        position: relative;
+        bottom: 350px;
+        
+    }
+    .stopwatch h1{
+        margin-top: 60px;
+        font-size: 3rem;
+        font-weight: 400;
+        position: relative;
+        left: 10px;
+        bottom: 60px;
+    }
+    .buttons{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        bottom: 50px;
+    }
+
+    .buttons img{
+        width: 50px;
+        margin: 0 20px;
+        cursor: pointer;
+    }
+
+    .buttons img:nth-child(2){
+        width: 50px;
+    }
+    .scoreboard{
+               display: grid;
+               grid-template-columns:repeat( 2, 1fr);
+               width: 520px;
+               font-family: Arial, Helvetica, sans-serif;
+               font-style: italic;
+               position: relative;
+               bottom: 760px;
+               left: 475px;
+
+    }
+
+    .scoreboard__name ,.scoreboard__score{
+                               padding: 10px; 
+                               text-align: center;
+    }
+    .scoreboard__name {
+        font-weight: bold;
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+    }
+    .scoreboard__score{
+        font-size: 2.5em;
+    }
+    .scoreboard__score__controls{
+        display: flex;
+        position: relative;
+        bottom: 15px;
+
+    }
+    .scoreboard__control_button{
+        flex-grow: 1;
+        border: 1px solid black;
+        margin: 16px;
+        background: #eee;
+        cursor: pointer;
+        font-size: 2em;
+
+    }
+    .scoreboard__control_button:hover{
+                  background: #ddd;
+    }
+    .scoreboard__control_button:active
+    {
+        background-color: #ccc;
+    }
+
+
+</style>
+<body>
+    <div class="container">
+      <form action="" class="teama">
+        <h1>Teamname 1</h1>
+        <div class="left">
+            <label for="">SHORTS</label>
+         <input type="number" placeholder="" required>
+         </div>
+         <div class="left">
+            <LAbel>SHOTS ON TARGET</LAbel>
+            <input type="number" placeholder="" required>
+            </div>
+            <div class="left">
+                <LAbel>FOULS COMMITTED</LAbel>
+                <input type="number" placeholder="" required>
+                </div>
+                <div class="left">
+                    <LAbel>YELLOW CARD</LAbel>
+                    <input type="number" placeholder="" required>
+                    </div>
+                    <div class="left">
+                        <LAbel>RED CARDS</LAbel>
+                        <input type="number" placeholder="" required>
+                        </div>
+                        <div class="left">
+                            <LAbel>OFF SIDE</LAbel>
+                            <input type="number" placeholder="" required>
+                            </div>
+                            <div class="left">
+                                <LAbel>CORNERS</LAbel>
+                                <input type="number" placeholder="" required>
+                                </div>
+                                <div class="left">
+                                    <LAbel>POSSESSION</LAbel>
+                                    <input type="number" placeholder="" required>
+                                    </div>
+         </form>
+         </div>
+         <div class="containerss">
+            <form action="" class="teamb">
+              <h1>Teamname 2</h1>
+              <div class="right">
+                <label for="">SHORTS</label>
+               <input type="number" placeholder="" required>
+               </div>
+               <div class="right">
+                <LAbel>SHOTS ON TARGET</LAbel>
+                  <input type="number" placeholder="" required>
+                  </div>
+                  <div class="right">
+                    <LAbel>FOULS COMMITTED</LAbel>
+                      <input type="number" placeholder="" required>
+                      </div>
+                      <div class="right">
+                        <LAbel>YELLOW CARD</LAbel>
+                          <input type="number" placeholder="" required>
+                          </div>
+                          <div class="right">
+                            <LAbel>RED CARDS</LAbel>
+                              <input type="number" placeholder="" required>
+                              </div>
+                              <div class="right">
+                                <LAbel>OFF SIDE</LAbel>
+                                  <input type="number" placeholder="" required>
+                                  </div>
+                                  <div class="right">
+                                    <LAbel>CORNERS</LAbel>
+                                      <input type="number" placeholder="" required>
+                                      </div>
+                                      <div class="right">
+                                        <label for="">POSSESSION</label>
+                                          <input type="number" placeholder="" required>
+                                          </div>
+               </form>
+               </div> 
+
+        
+
+        
+    
+
+        
+    
+    <div class="stopwatch">
+        <h1>00:00:00</h1>
+        <div class="buttons">
+            <img src="img/stop.png" alt="" srcset="">
+            <img src="img/start.png" alt="" srcset="">
+            <img src="img/reset.png" alt="">
+        </div>
+    </div>
+
+    <div class="scoreboard">
+
+        <div class="scoreboard__name">
+            Teamname 1
+        </div>
+        <div class="scoreboard__name">
+            Teamname 2
+        </div>
+        <div class="scoreboard__score">3</div>
+        <div class="scoreboard__score">1</div>
+        <div class="scoreboard__score__controls">
+            <button class="scoreboard__control_button">-</button>
+            <button class="scoreboard__control_button">+</button>
+        </div>
+        <div class="scoreboard__score__controls">
+            <button class="scoreboard__control_button">-</button>
+            <button class="scoreboard__control_button">+</button>
+        </div>
+        
+    </div>
+</body>
+</html>

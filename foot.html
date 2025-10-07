@@ -1,0 +1,64 @@
+
+HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Football Scoreboard</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<style>
+ .scoreboard {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+	margin: 0;
+	padding: 20px;
+	background-color: #f0f0f0;
+}
+
+.team {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin: 20px;
+}
+
+.team-home {
+	border-right: 2px solid #ccc;
+	padding-right: 20px;
+}
+
+.team-away {
+	padding-left: 20px;
+}
+
+.timer {
+	font-size: 48px;
+	font-weight: bold;
+	margin-top: 40px;
+}
+
+</style>
+<body>
+	<div class="scoreboard">
+		<div class="team team-home">
+			<h2>Home Team</h2>
+			<p id="home-team-name">Team Name</p>
+			<p id="home-team-score">0</p>
+		</div>
+		<div class="team team-away">
+			<h2>Away Team</h2>
+			<p id="away-team-name">Team Name</p>
+			<p id="away-team-score">0</p>
+		</div>
+		<div class="timer">
+			<p id="game-time">00:00</p>
+		</div>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
